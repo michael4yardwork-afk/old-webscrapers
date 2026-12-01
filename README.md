@@ -1,4 +1,4 @@
-**Unedited archives of a bunch of really really old Python web scrapers I made during quarrantine**
+**Unedited archives of a bunch of really really old Python web scrapers I made during quarantine**
 
 There are plenty of bugs
 
